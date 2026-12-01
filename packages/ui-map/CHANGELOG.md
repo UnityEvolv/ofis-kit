@@ -1,5 +1,13 @@
 # @unityevolv/ofiskit-ui-map
 
+## 0.8.0
+
+### Minor Changes
+
+- [#73](https://github.com/UnityEvolv/ofis-kit/pull/73) [`c10918c`](https://github.com/UnityEvolv/ofis-kit/commit/c10918c5f97de4d6c743fcfd8231eee11eb92c56) Thanks [@nvamsiram](https://github.com/nvamsiram)! - The list view on a phone's width keeps a room card's heading for the room's name and what is happening in it, and puts every control the room has (Join or Knock, the padlock, the host's actions and the menu) on one row along the bottom of the card, under the people. `RoomBar` takes `below`, `children` and `end` for it. Wider lists are unchanged.
+
+- [#74](https://github.com/UnityEvolv/ofis-kit/pull/74) [`9cd8418`](https://github.com/UnityEvolv/ofis-kit/commit/9cd84188163eba5d873f34cd2fd4a121e5ba3191) Thanks [@nvamsiram](https://github.com/nvamsiram)! - The padlock is on every room that can be locked, for everybody: open on an open room, closed on a locked one. Until now an open room showed a padlock only to whoever stood in it, as their Lock button, so it turned up wherever a person walked and nobody else saw it. From outside the padlock is the room's state and nothing to press; inside it is still the Lock or Unlock button. A narrow bar leaves it out, as it does the head count.
+
 ## 0.7.1
 
 ### Patch Changes
